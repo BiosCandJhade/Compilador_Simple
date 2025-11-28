@@ -1,0 +1,14 @@
+Crea un archivo de recursos
+	Abre el Bloc de Notas, pega esto:
+	IDI_ICON1 ICON "icono.ico"
+	Guárdalo como:
+	icon.rc
+
+Compila el archivo de recursos
+	Abre la terminal en esa carpeta y ejecuta:
+
+	windres icon.rc -O coff -o icon.res
+	Esto generará un archivo icon.res.
+
+Recompilamos el programa:
+	g++ -std=c++11 Constantino.cpp icon.res -o Constantino.exe
